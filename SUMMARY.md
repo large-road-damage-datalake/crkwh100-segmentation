@@ -9,3 +9,7 @@
 
 Primary reference:
 - https://ieeexplore.ieee.org/document/8517148
+
+## Notes
+
+- UDTIRI-Crack holds 132 crops of CRKWH100 images; LRDDB image totals count them here.
